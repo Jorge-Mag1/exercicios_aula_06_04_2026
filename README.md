@@ -1,0 +1,2 @@
+# exercicios_aula_06_04_2026
+exercicios_aula_06_04_2026
